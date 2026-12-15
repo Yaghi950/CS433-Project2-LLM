@@ -1,0 +1,7 @@
+{
+  "comment": "Matched-compute Python pretraining experiment",
+  "sources": {
+    "fineweb": 0.8,
+    "codeparrot": 0.2
+  }
+}

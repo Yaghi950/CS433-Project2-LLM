@@ -1,0 +1,20 @@
+{
+  "d12_A0_matched": {
+    "total": 91,
+    "empty": 0,
+    "syntax_invalid": 33,
+    "syntax_valid": 58,
+    "valid_with_function": 58,
+    "correct": 0,
+    "syntax_valid_percent": 63.73626373626374
+  },
+  "d12_A1": {
+    "total": 91,
+    "empty": 0,
+    "syntax_invalid": 20,
+    "syntax_valid": 71,
+    "valid_with_function": 70,
+    "correct": 0,
+    "syntax_valid_percent": 78.02197802197803
+  }
+}
