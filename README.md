@@ -942,3 +942,38 @@ discussions on GitHub.
 *Acknowledgements: the code is adapted from [nanochat](https://github.com/karpathy/nanochat) (MIT license, © Andrej
 Karpathy). Evaluation data comes from the GPT-3 arithmetic tasks, GSM8K, MAWPS and MBPP/MBPP+. Please
 cite them if you use them in your report.*
+
+
+## Independent reproduction
+
+The complete submission runner was executed in a fresh directory
+on SCITAS (job 5350315, commit c8b0fd19).
+It completed successfully in 7h24min on one L40S GPU.
+
+| Metric | Original B2 | Reproduced B2 |
+|---|---:|---:|
+| Overall score (%) | 11.8301 | 10.6353 |
+| Arithmetic (%) | 4.00 | 1.00 |
+| GSM8K (%) | 6.12 | 5.44 |
+| Python Math (%) | 35.00 | 35.00 |
+| MBPP (%) | 2.20 | 1.10 |
+| Training budget used (%) | 95.75 | 95.75 |
+
+All seven displayed dataset fingerprint prefixes matched.
+Training hyperparameters, SFT mixture, evaluation configuration
+and total training FLOPs were identical.
+
+The original run reused the previously trained fixed tokenizer,
+whereas reproduction rebuilt it. Both used fixed initialization
+seeds, but deterministic PyTorch algorithms were not explicitly
+enabled. The runs also used different L40S compute nodes.
+
+The full pipeline is operationally reproducible, but exact
+numerical reproducibility was not achieved. The cause of the
+score difference was not isolated.
+
+The original B2 checkpoint remains the selected submission.
+The reproduction is reported separately and consumed an
+additional 2.872506273717289e18 training FLOPs.
+
+Reproduction results: `results/reproduction_B2/d12_B2.json`.
