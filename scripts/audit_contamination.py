@@ -1,10 +1,11 @@
 import json
+import os
 import re
 import unicodedata
 from pathlib import Path
 from collections import defaultdict
 
-ROOT = Path.home() / "nanochat_persistent/data/sft"
+ROOT = Path(os.environ.get("NANOCHAT_BASE_DIR", str(Path.home() / "nanochat_persistent"))) / "data/sft"
 LIMITS = {"smoltalk": 23000, "magicoder": 24082}
 B2 = {"gsm8k", "mbpp", "tinygsm", "smoltalk", "magicoder"}
 

@@ -980,3 +980,28 @@ The reproduction is reported separately and consumed an
 additional 2.872506273717289e18 training FLOPs.
 
 Reproduction results: `results/reproduction_B2/d12_B2.json`.
+
+## Additional error and decontamination analyses
+
+Run the paired B1/B2 comparison from the repository root:
+
+    python3 scripts/compare_B1_B2.py
+
+B2 improves 57 validation problems and regresses on 28,
+with a net gain of 29 correct answers (McNemar p=0.002195).
+These results are exploratory and do not measure seed robustness.
+
+Run the prompt overlap audit after preparing the SFT datasets,
+including the three F-series subsets:
+
+    NANOCHAT_BASE_DIR=/path/to/prepared/cache python3 scripts/audit_contamination.py
+
+No exact or normalized prompt overlaps were detected across
+217777 prompt occurrences and 638 validation problems.
+The audit does not exclude semantic or pretraining contamination.
+
+Results are available in:
+- results/B1_B2_comparison.json
+- results/contamination_audit.json
+- results/F_series_comparison.json
+- results/F_series_syntax_analysis.json
