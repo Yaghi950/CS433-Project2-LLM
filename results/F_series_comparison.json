@@ -1,0 +1,143 @@
+{
+  "F0_vs_F1": {
+    "all": {
+      "n": 638,
+      "improved": 29,
+      "regressed": 21,
+      "both_correct": 36,
+      "both_wrong": 552,
+      "net_gain": 8,
+      "mcnemar_p": 0.3222363203575469
+    },
+    "arithmetic": {
+      "n": 200,
+      "improved": 0,
+      "regressed": 1,
+      "both_correct": 3,
+      "both_wrong": 196,
+      "net_gain": -1,
+      "mcnemar_p": 1.0
+    },
+    "gsm8k_easy": {
+      "n": 147,
+      "improved": 7,
+      "regressed": 3,
+      "both_correct": 2,
+      "both_wrong": 135,
+      "net_gain": 4,
+      "mcnemar_p": 0.34375
+    },
+    "mbpp_easy": {
+      "n": 91,
+      "improved": 1,
+      "regressed": 3,
+      "both_correct": 0,
+      "both_wrong": 87,
+      "net_gain": -2,
+      "mcnemar_p": 0.625
+    },
+    "python_math": {
+      "n": 200,
+      "improved": 21,
+      "regressed": 14,
+      "both_correct": 31,
+      "both_wrong": 134,
+      "net_gain": 7,
+      "mcnemar_p": 0.31050465907901525
+    }
+  },
+  "F1_vs_F2": {
+    "all": {
+      "n": 638,
+      "improved": 27,
+      "regressed": 29,
+      "both_correct": 36,
+      "both_wrong": 546,
+      "net_gain": -2,
+      "mcnemar_p": 0.8938530948350217
+    },
+    "arithmetic": {
+      "n": 200,
+      "improved": 2,
+      "regressed": 0,
+      "both_correct": 3,
+      "both_wrong": 195,
+      "net_gain": 2,
+      "mcnemar_p": 0.5
+    },
+    "gsm8k_easy": {
+      "n": 147,
+      "improved": 6,
+      "regressed": 7,
+      "both_correct": 2,
+      "both_wrong": 132,
+      "net_gain": -1,
+      "mcnemar_p": 1.0
+    },
+    "mbpp_easy": {
+      "n": 91,
+      "improved": 3,
+      "regressed": 0,
+      "both_correct": 1,
+      "both_wrong": 87,
+      "net_gain": 3,
+      "mcnemar_p": 0.25
+    },
+    "python_math": {
+      "n": 200,
+      "improved": 16,
+      "regressed": 22,
+      "both_correct": 30,
+      "both_wrong": 132,
+      "net_gain": -6,
+      "mcnemar_p": 0.417692190836533
+    }
+  },
+  "F0_vs_F2": {
+    "all": {
+      "n": 638,
+      "improved": 29,
+      "regressed": 23,
+      "both_correct": 34,
+      "both_wrong": 552,
+      "net_gain": 6,
+      "mcnemar_p": 0.48845566937989204
+    },
+    "arithmetic": {
+      "n": 200,
+      "improved": 1,
+      "regressed": 0,
+      "both_correct": 4,
+      "both_wrong": 195,
+      "net_gain": 1,
+      "mcnemar_p": 1.0
+    },
+    "gsm8k_easy": {
+      "n": 147,
+      "improved": 7,
+      "regressed": 4,
+      "both_correct": 1,
+      "both_wrong": 135,
+      "net_gain": 3,
+      "mcnemar_p": 0.548828125
+    },
+    "mbpp_easy": {
+      "n": 91,
+      "improved": 3,
+      "regressed": 2,
+      "both_correct": 1,
+      "both_wrong": 85,
+      "net_gain": 1,
+      "mcnemar_p": 1.0
+    },
+    "python_math": {
+      "n": 200,
+      "improved": 18,
+      "regressed": 17,
+      "both_correct": 28,
+      "both_wrong": 137,
+      "net_gain": 1,
+      "mcnemar_p": 1.0
+    }
+  }
+}

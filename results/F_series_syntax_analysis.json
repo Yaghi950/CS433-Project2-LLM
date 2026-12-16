@@ -1,0 +1,32 @@
+{
+  "F0": {
+    "n": 91,
+    "valid_python": 80,
+    "invalid_or_missing": 11,
+    "missing_code": 0,
+    "top_level_function": 80,
+    "correct": 3,
+    "valid_but_incorrect": 77,
+    "valid_pct": 87.91208791208791
+  },
+  "F1": {
+    "n": 91,
+    "valid_python": 72,
+    "invalid_or_missing": 19,
+    "missing_code": 0,
+    "top_level_function": 72,
+    "correct": 1,
+    "valid_but_incorrect": 71,
+    "valid_pct": 79.12087912087912
+  },
+  "F2": {
+    "n": 91,
+    "valid_python": 74,
+    "invalid_or_missing": 17,
+    "missing_code": 0,
+    "top_level_function": 74,
+    "correct": 4,
+    "valid_but_incorrect": 70,
+    "valid_pct": 81.31868131868131
+  }
+}
