@@ -18,8 +18,11 @@ training compute budget.
 | B0 | 6.31 | 2.11 | 10.50 |
 | B1 | 8.07 | 2.79 | 13.35 |
 | B2 | 11.83 | 5.06 | 18.60 |
+| F0 | 7.80 | 2.70 | 12.90 |
+| F1 | 8.68 | 3.81 | 13.55 |
+| F2 | 8.83 | 3.97 | 13.70 |
 
-A0, A1, B0 and B1 are matched-compute experiments.
+A0, A1, B0, B1, F0, F1 and F2 are matched-compute experiments.
 B2 uses additional pretraining compute and is our
 selected submission candidate.
 
@@ -92,6 +95,10 @@ Recorded training compute is available in
 results/exploration_compute.json.
 Shared training stages are counted only once.
 
+Total completed research training: 5.179031438418248e18 FLOPs.
+Other experimental training: 2.3065251647009587e18 FLOPs.
+Accounting excludes smoke tests, evaluation and incomplete runs.
+
 ### Verification and limitations
 
 The protected starter-code files and architecture are unchanged.
@@ -107,7 +114,8 @@ Each experimental condition uses one training run.
 Validation results do not establish hidden-test performance
 or statistical significance.
 
-Packaged-model evaluation and F-series experiments are pending.
+Packaged-model evaluation passed, reproducing the 11.83% score.
+All three F-series experiments completed successfully.
 The fresh-directory reproduction runner has not yet been
 independently tested end to end.
 
