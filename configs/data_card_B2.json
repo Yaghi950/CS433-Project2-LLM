@@ -1,0 +1,35 @@
+{
+  "team": "Team 3",
+  "sources": [
+    {
+      "name": "fineweb",
+      "how_used": "Four shards of FineWeb. Used for the prescribed tokenizer and 80% of the target pretraining token mixture."
+    },
+    {
+      "name": "codeparrot",
+      "how_used": "Four shards of CodeParrot-clean, contributing 20% of the target pretraining token mixture to increase Python exposure."
+    },
+    {
+      "name": "gsm8k",
+      "how_used": "Official training examples with four repetitions for mathematical reasoning."
+    },
+    {
+      "name": "mbpp",
+      "how_used": "Permitted non-test examples with eight repetitions for Python function generation."
+    },
+    {
+      "name": "tinygsm",
+      "how_used": "21000 prepared training examples with one repetition for mathematical reasoning through Python."
+    },
+    {
+      "name": "smoltalk",
+      "how_used": "A 0.5 selection fraction of the 46000-example prepared pool, yielding 23000 planned examples for general instruction-following."
+    },
+    {
+      "name": "magicoder",
+      "how_used": "Official Python-filtered Magicoder source. Selection fraction 0.637366345543 yields 24082 planned examples, approximately matching the rendered content tokens of the removed half of SmolTalk."
+    }
+  ],
+  "notes": "B2 uses the official data preparation pipeline, including deduplication and validation decontamination. The prescribed FineWeb tokenizer is used. Pretraining starts from random initialization with a target 80:20 FineWeb-CodeParrot mixture for 7000 steps. SFT uses 80 steps and the pretrained optimizer state. The Magicoder substitution matches planned rendered content tokens within 306 tokens, but supervised token counts differ. Actual example exposure depends on packing and the fixed step limit. No external pretrained weights, additional synthetic data generation, model-based selection or reinforcement learning were used. Total training FLOPs are 2.872506273717289e18, within the 3e18 budget.",
+  "data_flops": 0.0
+}

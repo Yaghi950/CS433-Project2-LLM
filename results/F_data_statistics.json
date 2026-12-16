@@ -1,0 +1,41 @@
+{
+  "F0": {
+    "unique_examples": 24000,
+    "repetitions": 1,
+    "planned_examples": 24000,
+    "planned_content_tokens": 16369461,
+    "planned_supervised_tokens": 8253674,
+    "parseable_function_examples": 15115,
+    "parseable_function_fraction": 0.6297916666666666,
+    "fingerprint": "7854d3bc4635d509b5ed5cac4baf03d83c062ad5ea7b9b002e419a24221436b1",
+    "contaminated_removed": 0,
+    "planned_content_tokens_delta_vs_F1_percent": -0.07710248483526749,
+    "planned_supervised_tokens_delta_vs_F1_percent": -0.2348333188687879
+  },
+  "F1": {
+    "unique_examples": 12000,
+    "repetitions": 2,
+    "planned_examples": 24000,
+    "planned_content_tokens": 16382092,
+    "planned_supervised_tokens": 8273102,
+    "parseable_function_examples": 7533,
+    "parseable_function_fraction": 0.62775,
+    "fingerprint": "f6f19a3ef9508db4aef621e6845367e626d3c430b0af2761bcb1ec884dfed0c6",
+    "contaminated_removed": 0,
+    "planned_content_tokens_delta_vs_F1_percent": 0.0,
+    "planned_supervised_tokens_delta_vs_F1_percent": 0.0
+  },
+  "F2": {
+    "unique_examples": 12000,
+    "repetitions": 2,
+    "planned_examples": 24000,
+    "planned_content_tokens": 16369770,
+    "planned_supervised_tokens": 7917606,
+    "parseable_function_examples": 12000,
+    "parseable_function_fraction": 1.0,
+    "fingerprint": "c5c5dd76fe043eadc3b5813a27e8208c398d03c0133fd780569e55bca27e2924",
+    "contaminated_removed": 0,
+    "planned_content_tokens_delta_vs_F1_percent": -0.0752162788488775,
+    "planned_supervised_tokens_delta_vs_F1_percent": -4.297009755228453
+  }
+}

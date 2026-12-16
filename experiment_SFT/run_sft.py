@@ -12,7 +12,7 @@ BASE_MIXTURE = "gsm8k:4,mbpp:8,tinygsm:1,smoltalk:0.5"
 def main():
     parser = argparse.ArgumentParser(description="Train F0, F1 and F2 at the same SFT budget.")
     parser.add_argument("--steps", type=int, default=common.DEFAULT_STEPS)
-    parser.add_argument("--device-batch-size", type=int, default=8)
+    parser.add_argument("--device-batch-size", type=int, default=16)
     args = parser.parse_args()
     if args.steps < 1:
         parser.error("--steps must be positive")
@@ -30,7 +30,7 @@ def main():
             [
                 sys.executable, "-m", "scripts.chat_sft",
                 "--source=base", "--model-tag=d12_B_base", "--model-step=2520",
-                f"--output-tag={tag}", "--load-optimizer=0",
+                f"--output-tag={tag}", "--load-optimizer=1",
                 f"--mixture={BASE_MIXTURE},{source}:{repeats}",
                 f"--batch-size={common.GLOBAL_BATCH_SIZE}",
                 f"--max-seq-len={common.CONTEXT_LENGTH}",
@@ -38,7 +38,7 @@ def main():
                 f"--num-iterations={args.steps}",
                 "--init-lr-frac=0.8", "--warmup-ratio=0.0",
                 "--warmdown-ratio=0.5", "--final-lr-frac=0.0",
-                "--val-every=-1", "--save-every=-1", "--run=dummy",
+                "--val-every=0", "--save-every=-1", "--run=dummy",
             ],
             env=env,
             check=True,
