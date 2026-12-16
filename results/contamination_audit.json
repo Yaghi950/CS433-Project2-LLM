@@ -1,0 +1,68 @@
+{
+  "gsm8k": {
+    "rows": 7100,
+    "user_prompts": 7100,
+    "exact_problem_count": 0,
+    "normalized_problem_count": 0,
+    "B2_prefix_matches": 0,
+    "matched_ids": []
+  },
+  "magicoder": {
+    "rows": 37784,
+    "user_prompts": 37784,
+    "exact_problem_count": 0,
+    "normalized_problem_count": 0,
+    "B2_prefix_matches": 0,
+    "matched_ids": []
+  },
+  "magicoder_f0": {
+    "rows": 24000,
+    "user_prompts": 24000,
+    "exact_problem_count": 0,
+    "normalized_problem_count": 0,
+    "B2_prefix_matches": 0,
+    "matched_ids": []
+  },
+  "magicoder_f1": {
+    "rows": 12000,
+    "user_prompts": 12000,
+    "exact_problem_count": 0,
+    "normalized_problem_count": 0,
+    "B2_prefix_matches": 0,
+    "matched_ids": []
+  },
+  "magicoder_f2": {
+    "rows": 12000,
+    "user_prompts": 12000,
+    "exact_problem_count": 0,
+    "normalized_problem_count": 0,
+    "B2_prefix_matches": 0,
+    "matched_ids": []
+  },
+  "mbpp": {
+    "rows": 446,
+    "user_prompts": 446,
+    "exact_problem_count": 0,
+    "normalized_problem_count": 0,
+    "B2_prefix_matches": 0,
+    "matched_ids": []
+  },
+  "smoltalk": {
+    "rows": 46000,
+    "user_prompts": 103447,
+    "exact_problem_count": 0,
+    "normalized_problem_count": 0,
+    "B2_prefix_matches": 0,
+    "matched_ids": []
+  },
+  "tinygsm": {
+    "rows": 21000,
+    "user_prompts": 21000,
+    "exact_problem_count": 0,
+    "normalized_problem_count": 0,
+    "B2_prefix_matches": 0,
+    "matched_ids": []
+  },
+  "B2_total_unique_matches": 0,
+  "B2_matched_ids": []
+}
