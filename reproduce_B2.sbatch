@@ -20,7 +20,7 @@ WORK="${TMPDIR:?TMPDIR unavailable}/reproduction_B2"
 mkdir -p "$WORK"
 df -h "$WORK"
 
-git clone --local "$REPO" "$WORK/repo"
+git clone --local --no-hardlinks "$REPO" "$WORK/repo"
 cd "$WORK/repo"
 
 cp -a "$REPO/.venv" .venv
