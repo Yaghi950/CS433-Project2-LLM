@@ -1,5 +1,120 @@
 # CS-433 Project 2, Option A: Compute-Limited LLM Training for Math & Code
 
+## Team 3 - Python training data at a fixed compute budget
+
+### Research objective
+
+We investigate whether Python-oriented training data improves
+mathematical reasoning and code generation under a fixed
+training compute budget.
+
+### Validation results (%)
+
+| Model | Overall | Math | Code |
+|---|---:|---:|---:|
+| Baseline | 5.31 | 2.36 | 8.25 |
+| A0 | 4.59 | 2.18 | 7.00 |
+| A1 | 4.98 | 2.70 | 7.25 |
+| B0 | 6.31 | 2.11 | 10.50 |
+| B1 | 8.07 | 2.79 | 13.35 |
+| B2 | 11.83 | 5.06 | 18.60 |
+
+A0, A1, B0 and B1 are matched-compute experiments.
+B2 uses additional pretraining compute and is our
+selected submission candidate.
+
+### Final model
+
+- Depth: 12; width: 768; context length: 1024.
+- Pretraining: 80% FineWeb, 20% CodeParrot.
+- Pretraining steps: 7000.
+- SFT steps: 80.
+- Global batch size: 512.
+- No reinforcement learning.
+- Total training FLOPs: 2.872506273717289e18.
+- Budget utilization: 95.75%.
+
+
+### Setup and reproduction
+
+Requires Python 3.10+, uv and a CUDA-compatible GPU.
+
+Install dependencies:
+
+    uv sync --extra gpu
+    source .venv/bin/activate
+
+Reproduce the final model using a fresh data directory:
+
+    export NANOCHAT_BASE_DIR=/path/to/fresh/nanochat
+    NPROC=1 bash runs/experiment.sh
+
+The runner prepares datasets, trains the fixed tokenizer,
+pretrains from scratch, performs SFT, evaluates and packages
+the final model.
+
+Original B2 training took approximately 7h18 on one L40S.
+
+### SFT recipe
+
+    gsm8k:4,mbpp:8,tinygsm:1,smoltalk:0.5,magicoder:0.637366345543
+
+### Experiment design
+
+- A0: matched-compute baseline SFT.
+- A1: replace half of SmolTalk content tokens with Magicoder.
+- B0: Python-oriented pretraining with original SFT.
+- B1: Python-oriented pretraining with modified SFT.
+- B2: extended pretraining using the B1 data recipe.
+- F-series: diversity, repetition and filtering experiments.
+
+### Repository files
+
+- runs/experiment.sh: final reproduction runner.
+- configs/data/B.json: approved training datasets.
+- configs/mixtures/B.json: pretraining mixture.
+- configs/data_card_B2.json: final data card.
+- experiment_SFT/: diversity and filtering experiments.
+- results/: evaluation results and compute accounting.
+
+Large datasets and checkpoints are excluded from Git.
+The official preparation pipeline downloads the datasets.
+
+
+### Compute accounting
+
+- Pretraining FLOPs: 2.840048575709184e18.
+- SFT FLOPs: 3.245769800810496e16.
+- RL FLOPs: 0.
+- Data selection model FLOPs: 0.
+
+Recorded training compute is available in
+results/exploration_compute.json.
+Shared training stages are counted only once.
+
+### Verification and limitations
+
+The protected starter-code files and architecture are unchanged.
+
+The standard FLOP check passes. On the final architecture,
+training and decode checks pass, but prefill differs by -7.31%.
+This is consistent with causal versus dense attention accounting.
+The original implementation is retained.
+
+Both verification logs are available in results/.
+
+Each experimental condition uses one training run.
+Validation results do not establish hidden-test performance
+or statistical significance.
+
+Packaged-model evaluation and F-series experiments are pending.
+The fresh-directory reproduction runner has not yet been
+independently tested end to end.
+
+---
+
+
+
 You get a fixed compute budget, counted in FLOPs, and an empty model. With that budget you train a small
 language model **from scratch**, to score as high as possible on a **hidden** suite of grade-school math and basic
 Python programming problems. Every model is evaluated the same way: one greedy answer per problem.
