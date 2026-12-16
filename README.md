@@ -95,7 +95,9 @@ Recorded training compute is available in
 results/exploration_compute.json.
 Shared training stages are counted only once.
 
-Total completed research training: 5.179031438418248e18 FLOPs.
+Original experimental training: 5.179031438418248e18 FLOPs.
+Independent reproduction: 2.872506273717289e18 FLOPs.
+Total research training: 8.051537712135537e18 FLOPs.
 Other experimental training: 2.3065251647009587e18 FLOPs.
 Accounting excludes smoke tests, evaluation and incomplete runs.
 
@@ -116,8 +118,9 @@ or statistical significance.
 
 Packaged-model evaluation passed, reproducing the 11.83% score.
 All three F-series experiments completed successfully.
-The fresh-directory reproduction runner has not yet been
-independently tested end to end.
+The fresh-directory reproduction runner completed successfully.
+The reproduced score was 10.64% versus the original 11.83%.
+See Independent reproduction below for details.
 
 ---
 

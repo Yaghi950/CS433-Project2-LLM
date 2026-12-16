@@ -252,5 +252,13 @@
       }
     }
   ],
-  "notes": "Excludes smoke tests, evaluation and incomplete runs."
+  "notes": "Original experiment totals exclude smoke tests, evaluation, incomplete runs and independent reproduction. Independent reproduction is accounted for separately.",
+  "independent_reproduction": {
+    "job_id": 5350315,
+    "commit": "c8b0fd19e0d77c4048bd13be844b3326ceba7ec9",
+    "training_flops": 2.872506273717289e+18,
+    "validation_score": 0.1063526949241235,
+    "included_in_submission_lineage": false
+  },
+  "total_training_flops_including_reproduction": 8.051537712135537e+18
 }
